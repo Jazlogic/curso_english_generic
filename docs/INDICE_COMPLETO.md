@@ -283,3 +283,4 @@ Este archivo contiene **la vista general completa** del curso de inglés genéri
 **📚 Estado del Curso**: **EN DESARROLLO** 🚧
 
 **🔄 Próximos Pasos**: Continuar desarrollando todos los niveles del curso con contenido completo, ejercicios prácticos, instrucciones para IA y respuestas detalladas a todos los quizzes.
+

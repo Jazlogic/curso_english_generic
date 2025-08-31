@@ -419,3 +419,4 @@ Este archivo contiene **todas las respuestas y definiciones completas** del Quiz
 **🎉 ¡Felicitaciones por completar el Quiz del Nivel Principiante 2!**
 
 **Recuerda**: El vocabulario cotidiano es fundamental para comunicarte en inglés. ¡Usa estas palabras en tu vida diaria y verás cómo mejora tu fluidez! 🚀
+

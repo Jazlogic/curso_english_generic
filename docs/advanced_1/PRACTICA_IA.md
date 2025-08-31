@@ -348,3 +348,4 @@ El usuario debe poder participar en conversaciones empresariales usando futuro p
 ---
 
 *¡Recuerda! El objetivo es crear una experiencia de aprendizaje empresarial efectiva. Mantén el tono profesional, corrige errores suavemente y celebra cada paso del progreso del usuario en habilidades empresariales.* 🎉💼📈
+

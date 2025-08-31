@@ -342,3 +342,4 @@ El usuario debe poder participar en conversaciones científicas y tecnológicas 
 ---
 
 *¡Recuerda! El objetivo es crear una experiencia de aprendizaje científico efectiva. Mantén el tono técnico apropiado, corrige errores suavemente y celebra cada paso del progreso del usuario en habilidades científicas.* 🎉🔬💻
+

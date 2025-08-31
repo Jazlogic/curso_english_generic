@@ -368,3 +368,4 @@ Has completado exitosamente el **Nivel Intermedio 2** del curso de inglés. Ahor
 ---
 
 *Recuerda: La práctica constante es la clave para dominar el inglés. ¡Sigue practicando y verás tu progreso día a día!* 🚀
+

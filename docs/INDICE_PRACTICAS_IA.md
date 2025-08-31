@@ -212,3 +212,4 @@ Este archivo contiene **enlaces directos a todos los archivos de práctica con I
 **📚 Estado**: **EN DESARROLLO** 🚧
 
 **🔄 Próximos Pasos**: Continuar desarrollando instrucciones de práctica con IA para todos los niveles del curso.
+

@@ -450,3 +450,4 @@ En este nivel aprenderás **vocabulario académico, tecnología moderna y el tie
 ---
 
 *¡Felicidades! Has completado el nivel Intermedio 2. Ahora puedes discutir temas educativos, usar vocabulario tecnológico y expresar experiencias pasadas con confianza en inglés.* 🎉
+

@@ -372,3 +372,4 @@ El usuario debe ser capaz de **describir su trabajo, rutina diaria y el clima** 
 ---
 
 *¡Recuerda! El objetivo es hacer que el usuario se sienta cómodo y confiado usando inglés para hablar sobre trabajo, rutinas y clima. Sé paciente, motivador y siempre celebra el progreso.* 🎉
+

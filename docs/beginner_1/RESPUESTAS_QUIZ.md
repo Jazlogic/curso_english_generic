@@ -381,3 +381,4 @@ Este archivo contiene **todas las respuestas y definiciones completas** del Quiz
 **🎉 ¡Felicitaciones por completar el Quiz del Nivel Principiante 1!**
 
 **Recuerda**: Cada palabra que aprendas es un paso hacia tu meta de dominar el inglés. ¡Mantén la consistencia y verás resultados increíbles! 🚀
+

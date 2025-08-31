@@ -292,3 +292,4 @@ IA: "¡Perfecto! Ahora practiquemos juntos:
 ---
 
 **¡Recuerda**: Tu paciencia y aliento son fundamentales para el éxito del usuario. Cada palabra que aprenda es un paso hacia su meta de dominar el inglés! 🌟
+

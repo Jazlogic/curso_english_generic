@@ -372,3 +372,4 @@ Una vez que hayas completado todos los ejercicios y comprendas los conceptos, es
 **🎉 ¡Felicitaciones por completar el Nivel Principiante 2!**
 
 **Recuerda**: El vocabulario cotidiano es fundamental para comunicarte en inglés. ¡Usa estas palabras en tu vida diaria y verás cómo mejora tu fluidez! 🎯
+

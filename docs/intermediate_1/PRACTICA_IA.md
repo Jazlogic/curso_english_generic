@@ -418,3 +418,4 @@ El usuario debe ser capaz de **mantener conversaciones sociales informales, expr
 ---
 
 *¡Recuerda! El objetivo es hacer que el usuario se sienta cómodo y confiado en conversaciones sociales informales. Sé amigable, usa humor cuando sea apropiado, y siempre celebra el progreso. ¡Haz que aprender inglés sea divertido!* 🎉
+

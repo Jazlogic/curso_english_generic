@@ -348,3 +348,4 @@ El usuario debe poder mantener una conversación sobre viajes y cultura usando p
 ---
 
 *¡Recuerda! El objetivo es crear una experiencia de aprendizaje divertida y efectiva. Mantén la conversación fluida, corrige errores suavemente y celebra cada paso del progreso del usuario.* 🎉✈️🌍
+
